@@ -24,7 +24,6 @@ public partial class MainWindow : Window
             SystemEvents.SessionSwitch += (sender, e) => { UpdatePosition(); };
         }
         
-
         this.PointerPressed += DisplayIdentifyWindow_PointerPressed;
         this.Opened += DisplayIdentifyWindow_Opened;
 
