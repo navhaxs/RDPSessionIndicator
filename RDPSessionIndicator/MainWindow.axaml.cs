@@ -23,7 +23,10 @@ public partial class MainWindow : Window
         {
             SystemEvents.SessionSwitch += (sender, e) => { UpdatePosition(); };
         }
-        
+
+        // Fires when the display changes, e.g. the RDP client window is resized
+        Screens.Changed += (sender, e) => { UpdatePosition(); };
+
         this.PointerPressed += DisplayIdentifyWindow_PointerPressed;
         this.Opened += DisplayIdentifyWindow_Opened;
 
